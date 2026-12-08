@@ -5,6 +5,19 @@ Tags: `[bug]` `[feature]` `[ux]` `[refactor]`
 
 ---
 
+## 2026-12-08
+
+### [ux] `index.html` — Modernized hub page look and feel
+- New color system: glassmorphism cards (`backdrop-filter: blur`) over a deep near-black background with two slow-floating ambient gradient blobs (cyan/indigo) behind the layout, disabled under `prefers-reduced-motion`
+- Added a hero banner above the search bar with a time-of-day greeting ("Good morning/afternoon/evening, Clark" / late-night variant), a gradient-text title, and three live stat counters (Collections, Projects & labs, Interactive tools) computed from the DOM on load so they never go stale
+- Sidebar logo gained a small gradient glyph mark; active/hover nav links now use a left accent bar and subtle slide instead of a flat highlight; `.nav-badge.new` now gets its own pink tint (previously unstyled)
+- `.collection-card` / `.file-card` / `.widget-card`: icon chips now sit in a soft rounded tile that tints and rotates slightly on hover, cards lift with a soft shadow + accent border glow, and sections/cards fade-in on load
+- Defined the previously-unstyled `.tag.green` / `.tag.yellow` variants (used across many collection cards but missing from the stylesheet)
+- Search input gained a search glyph, focus glow ring, and a wrapping container (`.search-input-wrap`)
+- Loaded Inter via Google Fonts (previously referenced in `font-family` with no `<link>`, so it silently fell back to system fonts)
+- [bug] Fixed the plain `<footer>` at the bottom of the page (copyright/LinkedIn) still hardcoding old GitHub-dark colors (`#30363d`/`#0d1117`/`#58a6ff`) instead of the page's own theme variables, so it clashed visually with the redesigned page above it
+- [bug] `applyCollapseState()` crashed with `Cannot read properties of null (reading 'has')` when `getSavedCollapseState()` returned `null` (e.g. `localStorage` unavailable) and search was cleared via Escape; now defaults to an empty `Set`
+
 ## 2026-05-22
 
 ### [feature] `classroom-activities/data-governance/module-07-deliverables.html` — Module 07 Deliverables Page
