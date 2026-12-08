@@ -7,6 +7,11 @@ Tags: `[bug]` `[feature]` `[ux]` `[refactor]`
 
 ---
 
+## 2026-12-08
+
+### [ux] Hub page — modernized look and feel
+- `index.html` — glassmorphism cards, ambient gradient background, hero banner with live stats and greeting, refreshed nav/hover states, plus a footer color-mismatch fix and a null-crash fix in the section-collapse logic
+
 ## 2026-07-15
 
 ### [feature] Aviation — new industry primer

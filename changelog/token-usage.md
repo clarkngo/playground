@@ -149,3 +149,4 @@ Pull from: `~/.claude/projects/-Users-clark-playground/<session-id>.jsonl`
 | 2026-06-07 22:21 | 1,959 | 63,909 | 9,997,985 | $7.7343 | auto-hook snapshot <!-- hook:1780896063 -->
 | 2026-06-08 00:17 | 1,959 | 63,909 | 9,997,985 | $7.7343 | auto-hook snapshot <!-- hook:1780903050 -->
 | 2026-07-15 12:30 | 24,423 | 41,843 | 2,408,976 | $1.7776 | auto-hook snapshot <!-- hook:1784143810 -->
+| 2026-12-08 00:25 | 34 | 30,749 | 1,519,626 | $1.5690 | auto-hook snapshot <!-- hook:1796718358 -->
